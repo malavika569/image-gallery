@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Image Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>Image Gallery</h1>
+        <p class="subtitle">Hover, filter, and lightbox with smooth transitions</p>
+    </header>
+
+    <main class="container">
+        <section class="controls" aria-label="Gallery Filters">
+            <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-btn" data-filter="nature" aria-pressed="false">Nature</button>
+            <button class="filter-btn" data-filter="city" aria-pressed="false">City</button>
+            <button class="filter-btn" data-filter="people" aria-pressed="false">People</button>
+            <button class="filter-btn" data-filter="animals" aria-pressed="false">Animals</button>
+        </section>
+
+        <section class="gallery" aria-live="polite">
+            <!-- Each item uses data-category for filtering -->
+            <figure class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200&auto=format&fit=crop" alt="Mountain landscape at sunrise" loading="lazy">
+                <figcaption>Sunrise Mountains</figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="city">
+                <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1200&auto=format&fit=crop" alt="City skyline at night" loading="lazy">
+                <figcaption>City Nights</figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="people">
+                <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1200&auto=format&fit=crop" alt="Portrait of a smiling person" loading="lazy">
+                <figcaption>Portrait</figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="animals">
+                <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?q=80&w=1200&auto=format&fit=crop" alt="Close-up of a cat" loading="lazy">
+                <figcaption>Curious Cat</figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop" alt="Forest with sunlight beams" loading="lazy">
+                <figcaption>Forest Light</figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="city">
+                <img src="https://images.unsplash.com/photo-1465447142348-e9952c393450?q=80&w=1200&auto=format&fit=crop" alt="Street with neon signs" loading="lazy">
+                <figcaption>Neon Street</figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="people">
+                <img src="https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6?q=80&w=1200&auto=format&fit=crop" alt="Friends laughing together" loading="lazy">
+                <figcaption>Good Vibes</figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="animals">
+                <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1200&auto=format&fit=crop" alt="Dog running on a field" loading="lazy">
+                <figcaption>Happy Dog</figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1200&auto=format&fit=crop" alt="Beach and ocean waves" loading="lazy">
+                <figcaption>Ocean Breeze</figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="city">
+                <img src="https://images.unsplash.com/photo-1432839318976-b5c5785ce43f?q=80&w=1200&auto=format&fit=crop" alt="Old town street" loading="lazy">
+                <figcaption>Old Town</figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+        <button class="lightbox-close" aria-label="Close viewer">×</button>
+        <button class="lightbox-prev" aria-label="Previous image">‹</button>
+        <figure class="lightbox-content">
+            <img class="lightbox-image" alt="Expanded view">
+            <figcaption class="lightbox-caption"></figcaption>
+        </figure>
+        <button class="lightbox-next" aria-label="Next image">›</button>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
+
